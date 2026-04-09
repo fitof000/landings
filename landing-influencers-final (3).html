@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programa de Afiliados para Creadores — Método6K</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--g:#00c27a;--gd:#009960;--gdim:rgba(0,194,122,0.12);--gb:rgba(0,194,122,0.25);--bg:#090909;--b2:#111;--b3:#181818;--b4:#222;--br:rgba(255,255,255,0.07);--br2:rgba(255,255,255,0.13);--t:#f0f0f0;--t2:#999;--t3:#555}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--t);line-height:1.6;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:0;z-index:100;background:rgba(9,9,9,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--br);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-size:17px;font-weight:700;color:var(--t)}.logo span{color:var(--g)}
+.npill{background:var(--g);color:#000;font-weight:600;font-size:13px;padding:7px 18px;border-radius:8px;cursor:pointer;border:none;font-family:inherit}.npill:hover{background:var(--gd)}
+.hero{max-width:800px;margin:0 auto;padding:80px 2rem 64px;text-align:center}
+.badge{display:inline-flex;background:var(--gdim);border:1px solid var(--gb);color:var(--g);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:100px;margin-bottom:28px}
+.hero h1{font-size:clamp(26px,5vw,50px);font-weight:700;line-height:1.12;letter-spacing:-.03em;margin-bottom:20px}
+.hero h1 em{color:var(--g);font-style:normal}
+.hsub{font-size:16px;color:var(--t2);max-width:580px;margin:0 auto 40px;line-height:1.75}
+.hctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.bp{background:var(--g);color:#000;font-weight:700;font-size:14px;padding:13px 28px;border-radius:10px;cursor:pointer;border:none;font-family:inherit}.bp:hover{background:var(--gd)}
+.strip{border-top:1px solid var(--br);border-bottom:1px solid var(--br);background:var(--b2);padding:22px 2rem;display:flex;justify-content:center;gap:44px;flex-wrap:wrap}
+.sn{font-size:24px;font-weight:700;color:var(--g);text-align:center}
+.sl{font-size:11px;color:var(--t2);margin-top:2px;text-align:center}
+.sec{max-width:920px;margin:0 auto;padding:64px 2rem}
+.stag{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:12px}
+.sh{font-size:clamp(22px,3.5vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-bottom:12px}
+.ss{font-size:15px;color:var(--t2);max-width:540px;line-height:1.7}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:40px}
+.case{background:var(--b2);border:1px solid var(--br);border-radius:14px;padding:22px;cursor:pointer;transition:border-color .2s;position:relative;overflow:hidden}
+.case::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--g)}
+.case:hover{border-color:var(--g)}
+.cico{font-size:24px;margin-bottom:12px}
+.cchip{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--g);background:var(--gdim);padding:2px 8px;border-radius:100px;margin-bottom:8px}
+.cquote{font-size:12px;color:var(--t3);font-style:italic;margin-bottom:10px;line-height:1.5;border-left:2px solid var(--g);padding-left:10px}
+.ch{font-size:13px;font-weight:600;line-height:1.4;margin-bottom:7px}
+.cp{font-size:12px;color:var(--t2);line-height:1.6;margin-bottom:16px}
+.cn{font-size:30px;font-weight:700;color:var(--g);line-height:1}
+.cnl{font-size:11px;color:var(--t3);margin-top:2px}
+.cul{margin-top:12px;padding-top:12px;border-top:1px solid var(--br);display:flex;align-items:center;gap:6px;font-size:11px;color:var(--t3)}
+.case:hover .cul{color:var(--g)}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:40px}
+.kcard{background:var(--b2);border:1px solid var(--br);border-radius:12px;padding:20px;transition:border-color .2s}.kcard:hover{border-color:var(--g)}
+.kico{font-size:22px;margin-bottom:10px}.kh{font-size:13px;font-weight:600;margin-bottom:5px}.kp{font-size:12px;color:var(--t2);line-height:1.6}
+.klock{margin-top:28px;background:var(--b3);border:1px solid rgba(0,194,122,.2);border-radius:12px;padding:20px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.klico{font-size:28px;flex-shrink:0}.klb h3{font-size:14px;font-weight:600;margin-bottom:4px}.klb p{font-size:12px;color:var(--t2);line-height:1.6}
+.fmts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+@media(max-width:580px){.fmts{grid-template-columns:1fr}}
+.fmt{background:var(--b2);border:1px solid var(--br);border-radius:14px;padding:24px}
+.fmt.star{border-color:rgba(0,194,122,.3);background:rgba(0,194,122,.03)}
+.flbl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--t3);margin-bottom:5px;display:flex;align-items:center;gap:7px}
+.fsbadge{background:var(--gdim);color:var(--g);font-size:9px;font-weight:700;padding:2px 7px;border-radius:100px}
+.fh{font-size:16px;font-weight:600;margin-bottom:8px}.fp{font-size:13px;color:var(--t2);line-height:1.6;margin-bottom:14px}
+.flist{list-style:none;display:flex;flex-direction:column;gap:7px}
+.flist li{font-size:12px;color:var(--t2);display:flex;align-items:flex-start;gap:8px}
+.flist li::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--g);flex-shrink:0;margin-top:6px}
+.fnote{margin-top:14px;font-size:11px;color:var(--g);font-style:italic}
+.fijo-box{margin-top:16px;background:var(--b3);border:1px solid var(--br2);border-radius:10px;padding:16px 18px;font-size:13px;color:var(--t2);line-height:1.6;text-align:center}
+.fijo-box strong{color:var(--t)}
+.ctable{width:100%;border-collapse:collapse;font-size:13px;margin-top:40px}
+.ctable th{text-align:left;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--t3);padding:8px 14px;border-bottom:1px solid var(--br)}
+.ctable td{padding:13px 14px;border-bottom:1px solid var(--br);color:var(--t2)}
+.ctable td:first-child{font-weight:500;color:var(--t)}
+.ctable td.gv{color:var(--g);font-weight:700;font-size:15px}
+.ctable tr:last-child td{border-bottom:none}
+.ctable tr.hl{background:rgba(0,194,122,.05)}
+.cnote{margin-top:14px;background:var(--b3);border:1px solid var(--br2);border-left:3px solid var(--g);border-radius:10px;padding:16px 18px;font-size:12px;color:var(--t2);line-height:1.65}
+.cnote strong{color:var(--t)}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:20px}
+.bcard{background:var(--b3);border:1px solid var(--br);border-radius:10px;padding:16px}
+.bico{font-size:18px;margin-bottom:7px}.bh{font-size:12px;font-weight:600;margin-bottom:4px}.bpp{font-size:11px;color:var(--t2);line-height:1.6}
+.calc{background:var(--b2);border:1px solid var(--br);border-radius:18px;padding:32px;margin-top:40px}
+.calch{font-size:17px;font-weight:600;margin-bottom:24px}
+.ftabs{display:flex;gap:7px;margin-bottom:20px;flex-wrap:wrap}
+.ftab{background:var(--b3);border:1px solid var(--br);border-radius:7px;padding:7px 14px;font-size:12px;font-weight:500;color:var(--t2);cursor:pointer;font-family:inherit}
+.ftab.on{background:var(--gdim);border-color:var(--gb);color:var(--g)}
+.crow{margin-bottom:18px}
+.clbl{display:flex;justify-content:space-between;font-size:12px;color:var(--t2);margin-bottom:7px}
+.clbl span:last-child{font-weight:600;color:var(--t)}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:3px;border-radius:2px;background:var(--b4);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--g);cursor:pointer;border:3px solid var(--b2)}
+.cres{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+@media(max-width:500px){.cres{grid-template-columns:repeat(2,1fr)}}
+.rcard{background:var(--b3);border-radius:9px;padding:13px;text-align:center}
+.rcard.feat{background:rgba(0,194,122,.08);border:1px solid var(--gb)}
+.rn{font-size:17px;font-weight:700;color:var(--g)}.rl{font-size:10px;color:var(--t3);margin-top:2px}
+.cfoot{margin-top:12px;font-size:11px;color:var(--t3);text-align:center}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:40px}
+.step{background:var(--b2);border:1px solid var(--br);border-radius:12px;padding:20px}
+.stepn{width:28px;height:28px;border-radius:50%;background:var(--gdim);border:1px solid var(--gb);color:var(--g);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.step h3{font-size:13px;font-weight:600;margin-bottom:5px}.step p{font-size:12px;color:var(--t2);line-height:1.6}
+.faqs{margin-top:40px;display:flex;flex-direction:column;gap:8px}
+.fq{background:var(--b2);border:1px solid var(--br);border-radius:10px;overflow:hidden}
+.fqq{width:100%;background:none;border:none;color:var(--t);text-align:left;padding:16px 20px;font-size:13px;font-weight:500;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:inherit}
+.fqq:hover{color:var(--g)}
+.farr{flex-shrink:0;transition:transform .25s;color:var(--t3)}
+.fq.open .farr{transform:rotate(180deg);color:var(--g)}
+.fqa{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.fq.open .fqa{max-height:300px}
+.fqa p{padding:0 20px 16px;font-size:12px;color:var(--t2);line-height:1.7;border-top:1px solid var(--br);padding-top:12px}
+.ctaw{background:var(--b2);border-top:1px solid var(--br);border-bottom:1px solid var(--br)}
+.ctai{max-width:640px;margin:0 auto;padding:64px 2rem;text-align:center}
+.ctai h2{font-size:clamp(22px,3.5vw,36px);font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-bottom:12px}
+.ctai p{font-size:14px;color:var(--t2);margin-bottom:28px;line-height:1.65}
+.ctadisc{margin-top:12px;font-size:11px;color:var(--t3)}
+.hotmart-badge{display:inline-flex;align-items:center;gap:8px;background:var(--b3);border:1px solid var(--br2);border-radius:8px;padding:10px 16px;font-size:12px;color:var(--t2);margin-top:16px}
+.hotmart-badge strong{color:var(--t)}
+footer{padding:24px 2rem;text-align:center;font-size:11px;color:var(--t3)}
+footer a{color:var(--t3)}
+.mov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.87);z-index:1000;align-items:center;justify-content:center;padding:2rem}
+.mov.on{display:flex}
+.modal{background:var(--b2);border:1px solid var(--br2);border-radius:16px;padding:32px;max-width:480px;width:100%;position:relative;max-height:88vh;overflow-y:auto}
+.mcl{position:absolute;top:12px;right:16px;background:none;border:none;color:var(--t3);font-size:20px;cursor:pointer;line-height:1;padding:4px;font-family:inherit}
+.mcl:hover{color:var(--t)}
+.modal h2{font-size:18px;font-weight:700;margin-bottom:7px}
+.modal>p{font-size:13px;color:var(--t2);margin-bottom:20px;line-height:1.6}
+.mform label{display:block;font-size:11px;font-weight:600;color:var(--t2);margin-bottom:4px;text-transform:uppercase;letter-spacing:.06em}
+.mform input{width:100%;background:var(--b3);border:1px solid var(--br2);border-radius:8px;color:var(--t);font-size:13px;padding:10px 13px;margin-bottom:12px;font-family:inherit;outline:none;transition:border-color .2s}
+.mform input:focus{border-color:var(--g)}
+.msub{width:100%;background:var(--g);color:#000;font-weight:700;font-size:13px;padding:12px;border-radius:8px;border:none;cursor:pointer;font-family:inherit}
+.msub:hover{background:var(--gd)}
+.msucc{display:none;text-align:center;padding:12px 0}
+.msico{width:48px;height:48px;border-radius:50%;background:var(--gdim);border:2px solid var(--g);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:20px}
+.msucc h3{font-size:17px;font-weight:700;margin-bottom:8px}
+.msucc p{font-size:12px;color:var(--t2);line-height:1.6}
+.revealed{margin-top:20px;text-align:left}
+.rcase{background:var(--b3);border:1px solid rgba(0,194,122,.2);border-radius:9px;padding:16px;margin-bottom:9px}
+.rchip{display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--g);background:var(--gdim);padding:2px 7px;border-radius:100px;margin-bottom:7px}
+.rname{font-weight:600;font-size:13px;margin-bottom:3px}
+.ramt{font-size:22px;font-weight:700;color:var(--g);margin-bottom:5px}
+.rdesc{font-size:11px;color:var(--t2);line-height:1.6}
+</style>
+</head>
+<body>
+<nav><span class="logo">Método<span>6K</span></span><button class="npill" onclick="openAff()">Solicitar videollamada</button></nav>
+
+<div class="hero">
+  <div class="badge">Programa de afiliados — Creadores e influencers</div>
+  <h1>Tu audiencia ya está buscando esto en Google.<br><em>La pregunta es si vas a ser tú quien se lo recomiende.</em></h1>
+  <p class="hsub">Miles de personas en España buscan cómo sacar un extra de 300 a 700€ al mes con las apuestas cruzadas. Tú tienes la audiencia. Nosotros tenemos el producto, el kit completo y te acompañamos en cada paso.</p>
+  <div class="hctas"><button class="bp" onclick="openAff()">Solicitar videollamada →</button></div>
+</div>
+
+<div class="strip">
+  <div><div class="sn">6 años</div><div class="sl">en el mercado español</div></div>
+  <div><div class="sn">300–700€</div><div class="sl">al mes ganan nuestros usuarios</div></div>
+  <div><div class="sn">+100.000€</div><div class="sl">generados por afiliados</div></div>
+  <div><div class="sn">297,50€</div><div class="sl">comisión máxima por venta</div></div>
+</div>
+
+<section class="sec">
+  <p class="stag">Casos reales</p>
+  <h2 class="sh">Tres creadores. Tres formatos distintos. Más de 19.000€ de comisiones.</h2>
+  <p class="ss">Ninguno era experto en apuestas cruzadas cuando empezó. Solo tenían una audiencia que confiaba en ellos.</p>
+  <div class="cases">
+    <div class="case" onclick="openCase()">
+      <div class="cico">📹</div><div class="cchip">YouTube + Discord</div>
+      <div class="cquote">"No sabía nada de apuestas. Grabé un vídeo explicando lo que había aprendido."</div>
+      <div class="ch">Grabó un vídeo, hizo un webinar con su comunidad y lo dejó en YouTube</div>
+      <div class="cp">Ese vídeo sigue posicionando hoy y sigue generando comisiones sin haber hecho nada más. Una acción. Ingresos indefinidos.</div>
+      <div class="cn">+5.000€</div><div class="cnl">comisión generada — infoproducto</div>
+      <div class="cul">🔒 Ver nombre real y estrategia exacta →</div>
+    </div>
+    <div class="case" onclick="openCase()">
+      <div class="cico">📸</div><div class="cchip">Instagram · WhatsApp</div>
+      <div class="cquote">"Tengo 500k en Instagram pero fue mi grupo privado de 400 personas el que convirtió."</div>
+      <div class="ch">Medio millón de seguidores. Las ventas vinieron de su grupo privado de 400 personas</div>
+      <div class="cp">El tamaño importa menos que la confianza. Su grupo privado convirtió mejor que cualquier publicación masiva.</div>
+      <div class="cn">+4.000€</div><div class="cnl">comisión generada — infoproducto</div>
+      <div class="cul">🔒 Ver nombre real y estrategia exacta →</div>
+    </div>
+    <div class="case" onclick="openCase()">
+      <div class="cico">✍️</div><div class="cchip">Blog + Twitter · Recurrente</div>
+      <div class="cquote">"Cada mes publicaba cuánto había ganado. Sin filtros. Con números reales."</div>
+      <div class="ch">Publicaba sus resultados reales cada mes. La consistencia construyó una confianza que sigue rentando</div>
+      <div class="cp">La prueba social acumulada mes a mes generó un flujo constante de referidos. Sigue cobrando comisión recurrente hoy.</div>
+      <div class="cn">+10.000€</div><div class="cnl">comisión generada — recurrente SAAS</div>
+      <div class="cul">🔒 Ver nombre real y estrategia exacta →</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <p class="stag">Kit de afiliado</p>
+  <h2 class="sh">Tu trabajo es hablarle a tu audiencia.<br>El resto ya lo tenemos preparado.</h2>
+  <p class="ss">Solo adaptas el tono. Todo lo demás está listo desde el primer día. Y antes de empezar, te damos acceso gratuito a la plataforma para que lo vivas en tu propia cuenta.</p>
+  <div class="kgrid">
+    <div class="kcard"><div class="kico">🎬</div><div class="kh">Dos vídeos explicativos</div><div class="kp">Uno técnico y uno generalista. Para que hables del método con total seguridad.</div></div>
+    <div class="kcard"><div class="kico">✍️</div><div class="kh">Copies listos por formato</div><div class="kp">Textos para Instagram, YouTube, TikTok y comunidades. Listos para usar.</div></div>
+    <div class="kcard"><div class="kico">🎨</div><div class="kh">Creatividades e imágenes</div><div class="kp">Banners, stories y miniaturas con diseño profesional. No diseñas nada.</div></div>
+    <div class="kcard"><div class="kico">🎙️</div><div class="kh">Guión de vídeo personalizado</div><div class="kp">Te ayudamos a crear el guión adaptado a tu estilo. Tú grabas, nosotros estructuramos.</div></div>
+    <div class="kcard"><div class="kico">📄</div><div class="kh">Dossier explicativo completo</div><div class="kp">Todo lo que necesitas saber para hablar con confianza. Datos, cifras y objeciones resueltas.</div></div>
+    <div class="kcard"><div class="kico">🙋</div><div class="kh">FAQ de objeciones</div><div class="kp">Las 10 preguntas que te hará tu audiencia resueltas de antemano. Sin sorpresas.</div></div>
+    <div class="kcard"><div class="kico">📊</div><div class="kh">Datos reales de conversión</div><div class="kp">Tasa de conversión, ticket medio y LTV. Para argumentar con números reales.</div></div>
+    <div class="kcard"><div class="kico">🤝</div><div class="kh">Reuniones con el equipo</div><div class="kp">Acceso directo a los fundadores para coordinar el lanzamiento y acompañarte.</div></div>
+    <div class="kcard"><div class="kico">🆓</div><div class="kh">Acceso gratuito a la plataforma</div><div class="kp">Pruébalo tú primero. Habla de él con la honestidad de quien lo ha vivido en su cuenta.</div></div>
+  </div>
+  <div class="klock">
+    <div class="klico">🔒</div>
+    <div class="klb"><h3>El kit se entrega tras firmar el contrato</h3><p>Para proteger los materiales, la carpeta completa se entrega una vez firmado el acuerdo. En la videollamada te lo enseñamos todo antes de comprometerte a nada.</p></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <p class="stag">Formatos de colaboración</p>
+  <h2 class="sh">Aceptamos vídeos, posts, stories, hilos, comunidades y colaboraciones con pago fijo.</h2>
+  <p class="ss">Cualquier formato es válido. El webinar de lanzamiento es el que más convierte para ti y para nosotros. Los pagos fijos por colaboraciones puntuales también son negociables.</p>
+  <div class="fmts">
+    <div class="fmt star">
+      <div class="flbl"><span>Formato recomendado</span><span class="fsbadge">Mayor conversión</span></div>
+      <div class="fh">Webinar de lanzamiento</div>
+      <div class="fp">Tu comunidad se registra gratis. Nosotros hacemos el webinar contigo y vendemos a precio especial exclusivo. Tú cobras por cada venta.</div>
+      <ul class="flist">
+        <li>Haces stories o posts previos presentando el método</li>
+        <li>Tu comunidad se registra al webinar gratis</li>
+        <li>Nosotros presentamos y cerramos las ventas</li>
+        <li>Precio exclusivo para tu audiencia: 495€</li>
+        <li>Tú cobras comisión por cada venta generada</li>
+      </ul>
+      <div class="fnote">Es el formato que usaron Juan y Hugo. El que más convierte con diferencia.</div>
+    </div>
+    <div class="fmt">
+      <div class="flbl">Otros formatos válidos</div>
+      <div class="fh">Vídeo, post, story, hilo, comunidad</div>
+      <div class="fp">YouTube, Instagram, TikTok, Twitter, Discord, Telegram, WhatsApp. El contenido lo creas tú en tu propio tono.</div>
+      <ul class="flist">
+        <li>Vídeo de YouTube (evergreen — sigue vendiendo solo)</li>
+        <li>Post o carrusel en Instagram o LinkedIn</li>
+        <li>Hilo en Twitter / X</li>
+        <li>Mención en comunidad privada</li>
+        <li>Story o vídeo corto en TikTok o Reels</li>
+      </ul>
+      <div class="fnote">Precio estándar: 595€. El kit incluye materiales para todos estos formatos.</div>
+    </div>
+  </div>
+  <div class="fijo-box">
+    <strong>¿Prefieres una colaboración puntual con pago fijo?</strong> También lo valoramos. Si tu audiencia encaja y prefieres no trabajar a comisión, consúltanos en la videollamada y lo negociamos.
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <p class="stag">Comisiones</p>
+  <h2 class="sh">La escalera que ningún otro programa de afiliados en España te ofrece</h2>
+  <p class="ss">Empiezas en el 20% y puedes llegar al 50% de por vida. Sube por ventas acumuladas y por publicar tus resultados cada mes.</p>
+  <table class="ctable">
+    <thead><tr><th>Ventas acumuladas</th><th>Comisión base</th><th>Con actividad mensual</th><th>Por venta (595€)</th></tr></thead>
+    <tbody>
+      <tr><td>1 – 10 ventas</td><td class="gv">20%</td><td style="color:var(--t2)">25%</td><td style="color:var(--t2)">119€ / 148,75€</td></tr>
+      <tr><td>11 – 30 ventas</td><td class="gv">25%</td><td style="color:var(--t2)">30%</td><td style="color:var(--t2)">148,75€ / 178,50€</td></tr>
+      <tr><td>31 – 60 ventas</td><td class="gv">35%</td><td style="color:var(--t2)">40%</td><td style="color:var(--t2)">208,25€ / 238€</td></tr>
+      <tr class="hl"><td>61+ ventas <span style="font-size:10px;color:var(--g)">★ de por vida</span></td><td class="gv">45%</td><td style="color:var(--g);font-weight:700">50%</td><td style="color:var(--g);font-weight:700">267,75€ / 297,50€</td></tr>
+    </tbody>
+  </table>
+  <div class="cnote"><strong>¿Cómo se consigue el +5%?</strong> Publicando contenido mensual sobre las apuestas cruzadas o tus resultados durante 6 meses consecutivos. Los mejores afiliados acceden además al <strong>Discord privado</strong> donde coordinamos lanzamientos y compartimos datos reales.</div>
+  <div class="bgrid">
+    <div class="bcard"><div class="bico">🎯</div><div class="bh">Webinar exclusivo a 495€</div><div class="bpp">Precio especial solo en tus lanzamientos. Descuento que no existe en ningún otro canal.</div></div>
+    <div class="bcard"><div class="bico">🔒</div><div class="bh">Cookie de 60 días</div><div class="bpp">Si alguien hace clic hoy y compra en 45 días, la comisión es tuya.</div></div>
+    <div class="bcard"><div class="bico">💬</div><div class="bh">Discord privado</div><div class="bpp">Para los mejores afiliados. Datos reales, coordinación y atención directa del equipo.</div></div>
+    <div class="bcard"><div class="bico">📅</div><div class="bh">Pago el día 16</div><div class="bpp">Hotmart lo gestiona directamente en tu cuenta de afiliado. Desglose exacto cada mes.</div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <p class="stag">Calculadora</p>
+  <h2 class="sh">¿Cuánto podrías ganar con un webinar?</h2>
+  <p class="ss">El webinar es el formato con datos reales. Ajusta los parámetros de tu audiencia y ve tu estimación.</p>
+  <div class="calc">
+    <div class="calch">Tu potencial con el formato webinar (495€)</div>
+    <div class="crow"><div class="clbl"><span>Tamaño de tu audiencia</span><span id="av">10.000</span></div><input type="range" min="500" max="500000" step="500" value="10000" id="as" oninput="cu()"></div>
+    <div class="crow"><div class="clbl"><span>% de tu audiencia que se registra al webinar</span><span id="ev">3,0%</span></div><input type="range" min="1" max="15" step="0.5" value="3" id="es" oninput="cu()"></div>
+    <div class="crow"><div class="clbl"><span>% de registrados que compran (media real: 5–10%)</span><span id="cv">7,0%</span></div><input type="range" min="3" max="15" step="0.5" value="7" id="cs" oninput="cu()"></div>
+    <div class="cres">
+      <div class="rcard"><div class="rn" id="rr">300</div><div class="rl">Registrados al webinar</div></div>
+      <div class="rcard"><div class="rn" id="rv">21</div><div class="rl">Ventas estimadas</div></div>
+      <div class="rcard"><div class="rn" id="rm">2.079€</div><div class="rl">Comisión por webinar</div></div>
+      <div class="rcard feat"><div class="rn" id="ra">6.237€</div><div class="rl">Acumulado anual (3 webinars)</div></div>
+    </div>
+    <div class="cfoot">Comisión base del 20%. Conversión media real en webinars: 5–10%. Acumulado con 3 webinars al año.</div>
+  </div>
+  <div class="klock" style="margin-top:20px">
+    <div class="klico">📊</div>
+    <div class="klb"><h3>¿Y con otros formatos como YouTube o Instagram?</h3><p>El rendimiento de vídeos evergreen, posts o stories depende demasiado del canal y la audiencia. Lo evaluamos juntos en la videollamada con datos reales de tu cuenta.</p></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <p class="stag">Cómo funciona</p>
+  <h2 class="sh">Del primer contacto a tu primera comisión</h2>
+  <div class="steps">
+    <div class="step"><div class="stepn">1</div><h3>Solicitas la videollamada</h3><p>Nos cuentas sobre tu canal y audiencia. En menos de 24 horas agendamos una videollamada con el equipo.</p></div>
+    <div class="step"><div class="stepn">2</div><h3>Videollamada con el equipo</h3><p>Te explicamos el método, te damos acceso gratuito a la plataforma y te enseñamos el kit completo. Sin compromiso.</p></div>
+    <div class="step"><div class="stepn">3</div><h3>Firmas el contrato</h3><p>Comisiones, plazos y condiciones por escrito. Todo claro antes de empezar.</p></div>
+    <div class="step"><div class="stepn">4</div><h3>Lanzas y cobras</h3><p>Recibes el kit completo y lanzas. Hotmart gestiona el pago directamente en tu cuenta el día 16 de cada mes.</p></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <p class="stag">Preguntas frecuentes</p>
+  <h2 class="sh">Todo lo que necesitas saber</h2>
+  <div class="faqs">
+    <div class="fq"><button class="fqq" onclick="tf(this)">¿Es legal promocionar las apuestas cruzadas?<svg class="farr" width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button><div class="fqa"><p>Completamente legal en España. Las apuestas cruzadas, también conocidas como matched betting, son una técnica matemática que aprovecha los bonos promocionales de las casas de apuestas. No es juego compulsivo. Llevamos 6 años operando con total transparencia.</p></div></div>
+    <div class="fq"><button class="fqq" onclick="tf(this)">¿Necesito conocer el método para promocionarlo?<svg class="farr" width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button><div class="fqa"><p>No, pero en la videollamada te damos acceso gratuito para que lo pruebes antes de comprometerte. Cuando hayas visto el primer resultado real podrás recomendarlo con honestidad.</p></div></div>
+    <div class="fq"><button class="fqq" onclick="tf(this)">¿Hay exclusividad?<svg class="farr" width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button><div class="fqa"><p>No hay exclusividad obligatoria. Los afiliados que voluntariamente optan por exclusividad en apuestas cruzadas acceden a comisiones más altas y al Discord privado con el equipo.</p></div></div>
+    <div class="fq"><button class="fqq" onclick="tf(this)">¿Puedo pedir una colaboración con pago fijo?<svg class="farr" width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button><div class="fqa"><p>Sí. Si prefieres una colaboración puntual con pago fijo en lugar del modelo de comisión, lo valoramos y negociamos en la videollamada. Depende del tamaño y perfil de tu audiencia.</p></div></div>
+    <div class="fq"><button class="fqq" onclick="tf(this)">¿Cómo y cuándo cobro?<svg class="farr" width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button><div class="fqa"><p>Hotmart gestiona el pago directamente en tu cuenta de afiliado el día 16 de cada mes, por las ventas del mes anterior. Hay un período de seguridad de 30 días para cubrir posibles devoluciones. Recibirás el desglose exacto de cada venta.</p></div></div>
+    <div class="fq"><button class="fqq" onclick="tf(this)">¿Cuánto dura la cookie?<svg class="farr" width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button><div class="fqa"><p>60 días. Si alguien hace clic en tu enlace hoy y compra en 45 días, la comisión es tuya. El ciclo de decisión puede ser largo y los 60 días garantizan que no pierdes ninguna venta.</p></div></div>
+  </div>
+</section>
+
+<div class="ctaw"><div class="ctai">
+  <h2>Tu audiencia ya busca esto.<br><em style="color:var(--g)">Sé el primero en dárselo.</em></h2>
+  <p>Solicita la videollamada. Sin compromiso. En la llamada te explicamos todo, te damos acceso gratuito y decidimos juntos si encaja.</p>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:10px">
+    <button class="bp" style="font-size:15px;padding:14px 36px" onclick="openAff()">Solicitar videollamada →</button>
+  </div>
+  <div class="hotmart-badge" style="margin:16px auto 0;display:inline-flex"><span>💳</span><span><strong>Pagos gestionados por Hotmart.</strong> Transparencia total en cada comisión.</span></div>
+  <div class="ctadisc">Sin cuotas · Sin exclusividad obligatoria · Respuesta en menos de 24h</div>
+</div></div>
+
+<footer>© 2025 Método6K · <a href="https://metodo6k.es">metodo6k.es</a></footer>
+
+<div class="mov" id="cm"><div class="modal">
+  <button class="mcl" onclick="cc()">×</button>
+  <div id="cf">
+    <h2>Descubre quiénes son y cómo lo hicieron</h2>
+    <p>Nombres reales, canales exactos y la estrategia paso a paso de los tres afiliados.</p>
+    <div class="mform">
+      <label>Nombre</label><input type="text" id="cfn" placeholder="Tu nombre">
+      <label>Email</label><input type="email" id="cfe" placeholder="tu@email.com">
+      <button class="msub" onclick="sc()">Ver los casos completos →</button>
+    </div>
+  </div>
+  <div class="msucc" id="cs2">
+    <div class="msico">✓</div><h3>Aquí están los casos reales</h3><p>También te hemos enviado un resumen a tu email.</p>
+    <div class="revealed">
+      <div class="rcase"><div class="rchip">YouTube + Discord · Infoproducto</div><div class="rname">Juan Toi</div><div class="ramt">+5.000€ de comisión</div><div class="rdesc">Juan hizo un único vídeo en YouTube y lo compartió en su comunidad de Discord. Ese vídeo sigue posicionando hoy y generando comisiones sin hacer nada más. También hizo un webinar de lanzamiento que fue su mayor pico de ventas.</div></div>
+      <div class="rcase"><div class="rchip">Instagram 500k · WhatsApp · Infoproducto</div><div class="rname">Hugo Monteagudo</div><div class="ramt">+4.000€ de comisión</div><div class="rdesc">Hugo tiene 500k en Instagram pero fue su grupo privado de WhatsApp de ~400 personas el que generó la mayoría de ventas. La confianza dentro del grupo vale más que el alcance masivo.</div></div>
+      <div class="rcase"><div class="rchip">Blog + Twitter · Recurrente</div><div class="rname">Marc Frau</div><div class="ramt">+10.000€ de comisión</div><div class="rdesc">Marc publicaba en su blog y tuiteaba mensualmente sus resultados reales. La consistencia y la prueba social acumulada mes a mes generaron confianza real. Sigue cobrando comisión recurrente hoy.</div></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="mov" id="am"><div class="modal">
+  <button class="mcl" onclick="ca()">×</button>
+  <div id="af">
+    <h2>Solicitar videollamada</h2>
+    <p>Deja tu nombre y email y te contacto en menos de 24 horas para agendar la videollamada con el equipo.</p>
+    <div class="mform">
+      <label>Nombre</label><input type="text" id="afn" placeholder="Tu nombre">
+      <label>Email</label><input type="email" id="afe" placeholder="tu@email.com">
+      <button class="msub" onclick="sa()">Enviar solicitud →</button>
+    </div>
+  </div>
+  <div class="msucc" id="as2">
+    <div class="msico">✓</div><h3>¡Solicitud recibida!</h3><p>Te escribo antes de 24 horas para agendar la videollamada. Revisa tu bandeja de entrada.</p>
+  </div>
+</div></div>
+
+<script>
+function cu(){
+  var a=parseInt(document.getElementById('as').value);
+  var e=parseFloat(document.getElementById('es').value);
+  var c=parseFloat(document.getElementById('cs').value);
+  document.getElementById('av').textContent=a.toLocaleString('es-ES');
+  document.getElementById('ev').textContent=e.toFixed(1).replace('.',',')+"%";
+  document.getElementById('cv').textContent=c.toFixed(1).replace('.',',')+"%";
+  var reg=Math.round(a*(e/100));
+  var v=Math.round(reg*(c/100));
+  var comm=Math.round(v*495*0.20);
+  var anual=Math.round(comm*3);
+  document.getElementById('rr').textContent=reg.toLocaleString('es-ES');
+  document.getElementById('rv').textContent=v.toLocaleString('es-ES');
+  document.getElementById('rm').textContent=comm.toLocaleString('es-ES')+'€';
+  document.getElementById('ra').textContent=anual.toLocaleString('es-ES')+'€';
+}
+cu();
+function tf(btn){btn.parentElement.classList.toggle('open')}
+function openCase(){document.getElementById('cm').classList.add('on')}
+function cc(){document.getElementById('cm').classList.remove('on')}
+function sc(){
+  var n=document.getElementById('cfn').value,e=document.getElementById('cfe').value;
+  if(!n||!e){alert('Por favor rellena nombre y email.');return}
+  document.getElementById('cf').style.display='none';
+  document.getElementById('cs2').style.display='block';
+}
+function openAff(){document.getElementById('am').classList.add('on')}
+function ca(){document.getElementById('am').classList.remove('on')}
+function sa(){
+  var n=document.getElementById('afn').value,e=document.getElementById('afe').value;
+  if(!n||!e){alert('Por favor rellena nombre y email.');return}
+  document.getElementById('af').style.display='none';
+  document.getElementById('as2').style.display='block';
+}
+document.querySelectorAll('.mov').forEach(function(o){o.addEventListener('click',function(e){if(e.target===o)o.classList.remove('on')})});
+document.querySelectorAll('.case').forEach(function(c){c.addEventListener('click',openCase)});
+</script>
+</body>
+</html>
